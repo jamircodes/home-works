@@ -7,7 +7,7 @@ const getUsers = catchAsync(async (req, res, next) => {
     res.status(httpStatus.OK).json({
         status: "success",
         message: "all user retrieved successfully",
-        data: users,
+        data: users
     });
 });
 const createUser = catchAsync(async (req, res, next) => {
@@ -20,6 +20,6 @@ const createUser = catchAsync(async (req, res, next) => {
 });
 export const UserController = {
     getUsers,
-    createUser,
+    createUser
 };
 //# sourceMappingURL=user.controller.js.map
