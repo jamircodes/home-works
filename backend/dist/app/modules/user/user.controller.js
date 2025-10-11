@@ -1,13 +1,13 @@
 import httpStatus from "http-status-codes";
 import { User } from "./user.model.js";
-import catchAsync from "../../../utils/catchAsync.js";
+import catchAsync from "../../utils/catchAsync.js";
 import { UserServices } from "./user.services.js";
 const getUsers = catchAsync(async (req, res, next) => {
     const users = await User.find({});
     res.status(httpStatus.OK).json({
         status: "success",
         message: "all user retrieved successfully",
-        data: users
+        data: users,
     });
 });
 const createUser = catchAsync(async (req, res, next) => {
@@ -20,6 +20,6 @@ const createUser = catchAsync(async (req, res, next) => {
 });
 export const UserController = {
     getUsers,
-    createUser
+    createUser,
 };
 //# sourceMappingURL=user.controller.js.map
